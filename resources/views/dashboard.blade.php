@@ -4,7 +4,7 @@
 @section('contenido')
     <style>
         .bienvenida { display: flex; align-items: center; gap: 16px; margin-bottom: 24px; }
-        .bienvenida .logo { font-size: 54px; color: #1e3a8a; }
+        .bienvenida .logo { font-size: 54px; color: #ea580c; }
         .bienvenida h1 { margin: 0; font-size: 26px; }
         .bienvenida p { margin: 4px 0 0; color: #6b7280; }
         .tarjetas { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-bottom: 28px; }
@@ -13,15 +13,15 @@
         .tarjeta .num { font-size: 30px; font-weight: bold; }
         .tarjeta .txt { font-size: 14px; opacity: .9; }
         .tarjeta i { font-size: 40px; opacity: .6; }
-        .c1 { background: #2563eb; } .c2 { background: #059669; } .c3 { background: #d97706; }
-        .c4 { background: #7c3aed; } .c5 { background: #0891b2; } .c6 { background: #dc2626; }
+        .c1 { background: #f97316; } .c2 { background: #374151; } .c3 { background: #d97706; }
+        .c4 { background: #059669; } .c6 { background: #dc2626; }
         .accesos { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 24px; }
     </style>
 
     <div class="bienvenida">
-        <i class="bi bi-receipt-cutoff logo"></i>
+        <i class="bi bi-tools logo"></i>
         <div>
-            <h1>Sistema de Facturación y Control de Inventarios</h1>
+            <h1>FerroMax · Panel de control</h1>
             <p>Bienvenido, {{ auth()->user()->name }}. Resumen del día {{ now()->format('d/m/Y') }}.</p>
         </div>
     </div>

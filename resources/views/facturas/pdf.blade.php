@@ -4,11 +4,11 @@
     <meta charset="UTF-8">
     <style>
         body { font-family: DejaVu Sans, sans-serif; font-size: 12px; color: #1f2937; }
-        h1 { font-size: 20px; margin: 0; color: #1e3a8a; }
-        .cab { border-bottom: 3px solid #1e3a8a; padding-bottom: 8px; margin-bottom: 14px; }
+        h1 { font-size: 22px; margin: 0; color: #ea580c; }
+        .cab { border-bottom: 3px solid #ea580c; padding-bottom: 8px; margin-bottom: 14px; }
         .num { float: right; text-align: right; }
         table { width: 100%; border-collapse: collapse; margin-top: 12px; }
-        th { background: #eff6ff; text-align: left; padding: 6px; border-bottom: 1px solid #9ca3af; }
+        th { background: #fff7ed; text-align: left; padding: 6px; border-bottom: 1px solid #9ca3af; }
         td { padding: 6px; border-bottom: 1px solid #e5e7eb; }
         .der { text-align: right; }
         .tot { width: 40%; margin-left: 60%; }
@@ -19,8 +19,8 @@
 <body>
     <div class="cab">
         <div class="num"><strong>FACTURA N.º {{ $factura->num_factura }}</strong><br>Fecha: {{ $factura->fecha_facturacion }}</div>
-        <h1>Facturación e Inventario</h1>
-        <div>Sistema de Facturación y Control de Inventarios</div>
+        <h1>FerroMax</h1>
+        <div>Ferretería y materiales de construcción</div>
     </div>
 
     <p>
@@ -53,6 +53,6 @@
         <tr><th>Total</th><th class="der">{{ number_format($factura->total_factura, 2) }}</th></tr>
     </table>
 
-    <div class="pie">Gracias por su compra</div>
+    <div class="pie">Gracias por su compra en FerroMax</div>
 </body>
 </html>

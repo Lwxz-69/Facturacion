@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Iniciar sesión</title>
+    <title>FerroMax - Iniciar sesión</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <style>
         * { box-sizing: border-box; }
         body {
             margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
             font-family: Arial, sans-serif;
-            background: linear-gradient(-45deg, #1e3a8a, #2563eb, #0ea5e9, #1e40af);
+            background: linear-gradient(-45deg, #1f2937, #f97316, #ea580c, #374151);
             background-size: 400% 400%;
             animation: fondo 12s ease infinite;
         }
@@ -23,10 +23,10 @@
             box-shadow: 0 20px 50px rgba(0,0,0,.3); animation: entrar .7s ease;
         }
         .tarjeta.error { animation: sacudir .5s; }
-        .logo { text-align: center; color: #1e3a8a; }
+        .logo { text-align: center; color: #ea580c; }
         .logo i { font-size: 56px; display: inline-block; transition: transform .4s; }
         .logo i:hover { transform: rotate(360deg) scale(1.1); }
-        h1 { text-align: center; font-size: 22px; margin: 8px 0 4px; color: #1f2937; }
+        h1 { text-align: center; font-size: 26px; margin: 8px 0 4px; color: #1f2937; }
         .sub { text-align: center; color: #6b7280; font-size: 14px; margin-bottom: 22px; }
 
         .campo { position: relative; margin-bottom: 16px; }
@@ -35,17 +35,17 @@
             width: 100%; padding: 12px 40px; border: 2px solid #e5e7eb; border-radius: 8px;
             font-size: 15px; outline: none; transition: border-color .3s, box-shadow .3s;
         }
-        .campo input:focus { border-color: #2563eb; box-shadow: 0 0 0 4px rgba(37,99,235,.15); }
-        .campo input:focus ~ i.icono { color: #2563eb; }
+        .campo input:focus { border-color: #f97316; box-shadow: 0 0 0 4px rgba(249,115,22,.15); }
+        .campo input:focus ~ i.icono { color: #f97316; }
         .ojo { position: absolute; right: 12px; top: 50%; transform: translateY(-50%); cursor: pointer; color: #9ca3af; }
-        .ojo:hover { color: #2563eb; }
+        .ojo:hover { color: #f97316; }
 
         .recordar { display: flex; align-items: center; gap: 8px; font-size: 14px; color: #4b5563; margin-bottom: 18px; }
         button.entrar {
-            width: 100%; padding: 12px; border: 0; border-radius: 8px; background: #2563eb; color: #fff;
+            width: 100%; padding: 12px; border: 0; border-radius: 8px; background: #f97316; color: #fff;
             font-size: 16px; cursor: pointer; transition: transform .2s, background .3s, box-shadow .3s;
         }
-        button.entrar:hover { background: #1d4ed8; transform: translateY(-2px); box-shadow: 0 8px 18px rgba(37,99,235,.4); }
+        button.entrar:hover { background: #ea580c; transform: translateY(-2px); box-shadow: 0 8px 18px rgba(249,115,22,.4); }
 
         .msg { padding: 10px 12px; border-radius: 8px; margin-bottom: 14px; font-size: 14px; display: flex; gap: 8px; align-items: center; animation: entrar .4s; }
         .msg.error { background: #fee2e2; color: #991b1b; }
@@ -54,9 +54,9 @@
 </head>
 <body>
     <div class="tarjeta {{ ($errors->any() || session('error')) ? 'error' : '' }}">
-        <div class="logo"><i class="bi bi-receipt-cutoff"></i></div>
-        <h1>Facturación e Inventario</h1>
-        <p class="sub">Ingresa tus credenciales para continuar</p>
+        <div class="logo"><i class="bi bi-tools"></i></div>
+        <h1>FerroMax</h1>
+        <p class="sub">Sistema de facturación e inventario para ferreterías</p>
 
         @if(session('ok'))
             <div class="msg ok"><i class="bi bi-check-circle-fill"></i> {{ session('ok') }}</div>
